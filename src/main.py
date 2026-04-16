@@ -14,7 +14,7 @@ from validators import check_password_strength, is_valid_pdf, RECOMMENDED_MIN_LE
 from utils import get_default_output_path
 
 
-APP_NAME = "PDFLocker"  # Rename in setup_app.py when you pick the final name.
+APP_NAME = "SecuraPDF"
 VERSION = "1.0.0"
 
 # Light mode as requested

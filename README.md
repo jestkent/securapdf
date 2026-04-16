@@ -1,4 +1,4 @@
-# PDFLocker
+# SecuraPDF
 
 A lightweight, offline PDF password locker for Windows.  
 Built as a free alternative to paid tools for password-protecting confidential PDFs.
@@ -9,7 +9,7 @@ Built as a free alternative to paid tools for password-protecting confidential P
 
 ## Why this exists
 
-Most "free" online PDF tools require you to upload your file to a server. That is unacceptable for confidential documents (medical records, legal papers, personal financial data). PDFLocker does everything locally on your PC.
+Most "free" online PDF tools require you to upload your file to a server. That is unacceptable for confidential documents (medical records, legal papers, personal financial data). SecuraPDF does everything locally on your PC.
 
 ## Features (v1)
 
@@ -23,7 +23,7 @@ Most "free" online PDF tools require you to upload your file to a server. That i
 
 ## Privacy guarantees
 
-PDFLocker is designed around these rules:
+SecuraPDF is designed around these rules:
 
 - **No network calls.** The app never connects to the internet. You can verify this with Wireshark or Windows Resource Monitor.
 - **No telemetry.** No analytics, no crash reporting, no update checks.
@@ -36,7 +36,7 @@ PDFLocker is designed around these rules:
 ### Option 1: Download the prebuilt .exe (easiest)
 
 1. Go to the [Releases page](../../releases)
-2. Download `PDFLocker.exe` from the latest release
+2. Download `SecuraPDF.exe` from the latest release
 3. Double-click to run. No install, no admin rights needed.
 
 > Windows may show a SmartScreen warning because the .exe is not code-signed. Click **More info**, then **Run anyway**. This warning appears for any unsigned program downloaded from the internet and does not mean the file is malicious. You can verify by checking the SHA-256 hash on the Releases page.
@@ -46,8 +46,8 @@ PDFLocker is designed around these rules:
 Requires Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pdf-locker.git
-cd pdf-locker
+git clone https://github.com/YOUR_USERNAME/securapdf.git
+cd securapdf
 pip install -r requirements.txt
 python src/main.py
 ```
@@ -64,14 +64,14 @@ The original file is left untouched. If you want to remove the original, do so m
 
 ## Security notes
 
-**This app protects files, not the PC it runs on.** For confidential documents, combine PDFLocker with:
+**This app protects files, not the PC it runs on.** For confidential documents, combine SecuraPDF with:
 
 - **Full-disk encryption** on your PC (BitLocker on Windows Pro, or VeraCrypt on Home)
 - **A password manager** to store your PDF passwords (Bitwarden, KeePassXC)
 - **Strong, unique passwords** per file (reuse defeats the purpose)
 - **Secure deletion** of the unencrypted original when no longer needed
 
-> **Important:** If you forget the password, the file cannot be recovered. PDFLocker has no backdoor or recovery mechanism. This is by design.
+> **Important:** If you forget the password, the file cannot be recovered. SecuraPDF has no backdoor or recovery mechanism. This is by design.
 
 ## Build your own .exe
 
@@ -82,7 +82,7 @@ pip install -r requirements-build.txt
 build.bat
 ```
 
-The output will be in `dist\PDFLocker.exe`. Expected size: under 30 MB.
+The output will be in `dist\SecuraPDF.exe`. Expected size: under 30 MB.
 
 ## Technology
 
@@ -97,7 +97,7 @@ Every release includes a `SHA256SUMS.txt` file listing hashes for each asset. Af
 
 ```powershell
 # PowerShell
-Get-FileHash .\PDFLocker.exe -Algorithm SHA256
+Get-FileHash .\SecuraPDF.exe -Algorithm SHA256
 ```
 
 Compare the output to the value in `SHA256SUMS.txt`. If they match, the file has not been tampered with.
