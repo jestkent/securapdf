@@ -1,0 +1,1330 @@
+{
+  "nodes": [
+    {
+      "id": "src_crypto_py",
+      "label": "crypto.py",
+      "file_type": "code",
+      "source_file": "src\\crypto.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_crypto_encrypt_pdf",
+      "label": "encrypt_pdf()",
+      "file_type": "code",
+      "source_file": "src\\crypto.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_crypto_verify_encrypted",
+      "label": "verify_encrypted()",
+      "file_type": "code",
+      "source_file": "src\\crypto.py",
+      "source_location": "L79"
+    },
+    {
+      "id": "src_crypto_compute_sha256",
+      "label": "compute_sha256()",
+      "file_type": "code",
+      "source_file": "src\\crypto.py",
+      "source_location": "L91"
+    },
+    {
+      "id": "src_crypto_rationale_1",
+      "label": "Core encryption module for PDFLocker. Uses pikepdf (qpdf bindings) for real AES-",
+      "file_type": "rationale",
+      "source_file": "src\\crypto.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_crypto_rationale_20",
+      "label": "Encrypt a PDF with a password.      Args:         input_path: Path to the source",
+      "file_type": "rationale",
+      "source_file": "src\\crypto.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "src_crypto_rationale_80",
+      "label": "Verify the output PDF is encrypted and the password actually opens it.     Retur",
+      "file_type": "rationale",
+      "source_file": "src\\crypto.py",
+      "source_location": "L80"
+    },
+    {
+      "id": "src_crypto_rationale_92",
+      "label": "Compute SHA-256 hash of a file. Streams in 64 KB chunks.",
+      "file_type": "rationale",
+      "source_file": "src\\crypto.py",
+      "source_location": "L92"
+    },
+    {
+      "id": "src_main_py",
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_main_pdflockerapp",
+      "label": "PDFLockerApp",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "src_main_pdflockerapp_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_main_pdflockerapp_build_ui",
+      "label": "._build_ui()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L39"
+    },
+    {
+      "id": "src_main_pdflockerapp_section_frame",
+      "label": "._section_frame()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L168"
+    },
+    {
+      "id": "src_main_pdflockerapp_browse_file",
+      "label": ".browse_file()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L179"
+    },
+    {
+      "id": "src_main_pdflockerapp_toggle_password_visibility",
+      "label": "._toggle_password_visibility()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L196"
+    },
+    {
+      "id": "src_main_pdflockerapp_on_password_change",
+      "label": "._on_password_change()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L201"
+    },
+    {
+      "id": "src_main_pdflockerapp_lock_pdf",
+      "label": ".lock_pdf()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L214"
+    },
+    {
+      "id": "src_main_pdflockerapp_encrypt_thread",
+      "label": "._encrypt_thread()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L273"
+    },
+    {
+      "id": "src_main_pdflockerapp_set_processing",
+      "label": "._set_processing()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L306"
+    },
+    {
+      "id": "src_main_pdflockerapp_update_status",
+      "label": "._update_status()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L315"
+    },
+    {
+      "id": "src_main_pdflockerapp_show_success",
+      "label": "._show_success()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L318"
+    },
+    {
+      "id": "src_main_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "src\\main.py",
+      "source_location": "L337"
+    },
+    {
+      "id": "src_main_rationale_1",
+      "label": "PDFLocker - Main UI A simple, privacy-focused PDF password locker. No network ca",
+      "file_type": "rationale",
+      "source_file": "src\\main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_utils_py",
+      "label": "utils.py",
+      "file_type": "code",
+      "source_file": "src\\utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_utils_get_default_output_path",
+      "label": "get_default_output_path()",
+      "file_type": "code",
+      "source_file": "src\\utils.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_utils_wipe_bytearray",
+      "label": "wipe_bytearray()",
+      "file_type": "code",
+      "source_file": "src\\utils.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "src_utils_rationale_1",
+      "label": "Utility helpers for PDFLocker.",
+      "file_type": "rationale",
+      "source_file": "src\\utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_utils_rationale_8",
+      "label": "Generate default output path: same folder, same name with '_locked' suffix.",
+      "file_type": "rationale",
+      "source_file": "src\\utils.py",
+      "source_location": "L8"
+    },
+    {
+      "id": "src_utils_rationale_17",
+      "label": "Overwrite a bytearray with zero bytes. Use for password buffers.",
+      "file_type": "rationale",
+      "source_file": "src\\utils.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "src_validators_py",
+      "label": "validators.py",
+      "file_type": "code",
+      "source_file": "src\\validators.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_validators_is_valid_pdf",
+      "label": "is_valid_pdf()",
+      "file_type": "code",
+      "source_file": "src\\validators.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "src_validators_check_password_strength",
+      "label": "check_password_strength()",
+      "file_type": "code",
+      "source_file": "src\\validators.py",
+      "source_location": "L53"
+    },
+    {
+      "id": "src_validators_rationale_1",
+      "label": "Input validation and password strength checks for PDFLocker.",
+      "file_type": "rationale",
+      "source_file": "src\\validators.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_validators_rationale_22",
+      "label": "Confirm the file exists, is within size limits, and starts with %PDF-.     Retur",
+      "file_type": "rationale",
+      "source_file": "src\\validators.py",
+      "source_location": "L22"
+    },
+    {
+      "id": "src_validators_rationale_54",
+      "label": "Evaluate password strength using zxcvbn.     Returns a dict with score (0-4), la",
+      "file_type": "rationale",
+      "source_file": "src\\validators.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "tests_test_crypto_py",
+      "label": "test_crypto.py",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_crypto_sample_pdf",
+      "label": "sample_pdf()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "tests_test_crypto_test_encrypt_aes256_succeeds",
+      "label": "test_encrypt_aes256_succeeds()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L29"
+    },
+    {
+      "id": "tests_test_crypto_test_encrypt_aes128_succeeds",
+      "label": "test_encrypt_aes128_succeeds()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "tests_test_crypto_test_verify_with_correct_password",
+      "label": "test_verify_with_correct_password()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L42"
+    },
+    {
+      "id": "tests_test_crypto_test_verify_with_wrong_password",
+      "label": "test_verify_with_wrong_password()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L48"
+    },
+    {
+      "id": "tests_test_crypto_test_already_encrypted_is_detected",
+      "label": "test_already_encrypted_is_detected()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "tests_test_crypto_test_missing_input_file",
+      "label": "test_missing_input_file()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L64"
+    },
+    {
+      "id": "tests_test_crypto_test_compute_sha256_is_stable",
+      "label": "test_compute_sha256_is_stable()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L69"
+    },
+    {
+      "id": "tests_test_crypto_test_is_valid_pdf_accepts_real_pdf",
+      "label": "test_is_valid_pdf_accepts_real_pdf()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L76"
+    },
+    {
+      "id": "tests_test_crypto_test_is_valid_pdf_rejects_non_pdf",
+      "label": "test_is_valid_pdf_rejects_non_pdf()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L81"
+    },
+    {
+      "id": "tests_test_crypto_test_is_valid_pdf_rejects_empty",
+      "label": "test_is_valid_pdf_rejects_empty()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L88"
+    },
+    {
+      "id": "tests_test_crypto_test_password_strength_weak_passwords_score_low",
+      "label": "test_password_strength_weak_passwords_score_low()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L95"
+    },
+    {
+      "id": "tests_test_crypto_test_password_strength_strong_passwords_score_high",
+      "label": "test_password_strength_strong_passwords_score_high()",
+      "file_type": "code",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L101"
+    },
+    {
+      "id": "tests_test_crypto_rationale_1",
+      "label": "Unit tests for PDFLocker crypto module. Run with: python -m pytest tests/",
+      "file_type": "rationale",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_crypto_rationale_21",
+      "label": "Create a minimal valid PDF for testing.",
+      "file_type": "rationale",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_crypto_py",
+      "target": "hashlib",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "pikepdf",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "src_crypto_verify_encrypted",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_py",
+      "target": "src_crypto_compute_sha256",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_rationale_1",
+      "target": "src_crypto_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_rationale_20",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_rationale_80",
+      "target": "src_crypto_verify_encrypted",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "src_crypto_rationale_92",
+      "target": "src_crypto_compute_sha256",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\crypto.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "threading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "tkinter",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "customtkinter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "validators",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "utils",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "src_main_pdflockerapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_build_ui",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_section_frame",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_browse_file",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_toggle_password_visibility",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_on_password_change",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_lock_pdf",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_encrypt_thread",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_set_processing",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L306",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_update_status",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L315",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp",
+      "target": "src_main_pdflockerapp_show_success",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L318",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_py",
+      "target": "src_main_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L337",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_init",
+      "target": "src_main_pdflockerapp_build_ui",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_build_ui",
+      "target": "src_main_pdflockerapp_section_frame",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_browse_file",
+      "target": "src_main_pdflockerapp_update_status",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_lock_pdf",
+      "target": "src_main_pdflockerapp_set_processing",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_main_pdflockerapp_update_status",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L275",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_main_pdflockerapp_show_success",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L299",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_main_pdflockerapp_set_processing",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L304",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_show_success",
+      "target": "src_main_pdflockerapp_on_password_change",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L327",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_main",
+      "target": "src_main_pdflockerapp",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L338",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_rationale_1",
+      "target": "src_main_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\main.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_py",
+      "target": "src_utils_get_default_output_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_py",
+      "target": "src_utils_wipe_bytearray",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_rationale_1",
+      "target": "src_utils_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_rationale_8",
+      "target": "src_utils_get_default_output_path",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_utils_rationale_17",
+      "target": "src_utils_wipe_bytearray",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\utils.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_py",
+      "target": "zxcvbn",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_py",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_py",
+      "target": "src_validators_check_password_strength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_rationale_1",
+      "target": "src_validators_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_rationale_22",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "src_validators_rationale_54",
+      "target": "src_validators_check_password_strength",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\validators.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tempfile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "pikepdf",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "validators",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_sample_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_encrypt_aes256_succeeds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_encrypt_aes128_succeeds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_verify_with_correct_password",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_verify_with_wrong_password",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_already_encrypted_is_detected",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_missing_input_file",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_compute_sha256_is_stable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_is_valid_pdf_accepts_real_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_is_valid_pdf_rejects_non_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_is_valid_pdf_rejects_empty",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_password_strength_weak_passwords_score_low",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_py",
+      "target": "tests_test_crypto_test_password_strength_strong_passwords_score_high",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_rationale_1",
+      "target": "tests_test_crypto_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_rationale_21",
+      "target": "tests_test_crypto_sample_pdf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_browse_file",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_on_password_change",
+      "target": "src_validators_check_password_strength",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L203",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_lock_pdf",
+      "target": "src_validators_check_password_strength",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_lock_pdf",
+      "target": "src_utils_get_default_output_path",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L251",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L276",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_crypto_verify_encrypted",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L285",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_pdflockerapp_encrypt_thread",
+      "target": "src_crypto_compute_sha256",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\main.py",
+      "source_location": "L297",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_encrypt_aes256_succeeds",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_encrypt_aes128_succeeds",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_verify_with_correct_password",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_verify_with_correct_password",
+      "target": "src_crypto_verify_encrypted",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_verify_with_wrong_password",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_verify_with_wrong_password",
+      "target": "src_crypto_verify_encrypted",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_already_encrypted_is_detected",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_missing_input_file",
+      "target": "src_crypto_encrypt_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_compute_sha256_is_stable",
+      "target": "src_crypto_compute_sha256",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_is_valid_pdf_accepts_real_pdf",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_is_valid_pdf_rejects_non_pdf",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_is_valid_pdf_rejects_empty",
+      "target": "src_validators_is_valid_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_password_strength_weak_passwords_score_low",
+      "target": "src_validators_check_password_strength",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_crypto_test_password_strength_strong_passwords_score_high",
+      "target": "src_validators_check_password_strength",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_crypto.py",
+      "source_location": "L103",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

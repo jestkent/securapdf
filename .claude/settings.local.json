@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"d:\\\\Desktop\\\\securapdf\" log --oneline -5)",
+      "Bash(git -C \"d:\\\\Desktop\\\\securapdf\" status --short)",
+      "Bash(Get-Item \"d:\\\\Desktop\\\\securapdf\\\\graphify-out\\\\cache\\\\ast\\\\*.json\")",
+      "Bash(Sort-Object LastWriteTime)",
+      "Bash(Select-Object -Last 1)",
+      "Bash(Select-Object Name, LastWriteTime)"
+    ]
+  }
+}
